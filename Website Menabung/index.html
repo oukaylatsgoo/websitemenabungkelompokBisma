@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUGAS WEB TABUNGAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <center>
+        <h1>WEB CELENGAN ONLINE</h1>
+        <p>Tugas Kelompok Informatika Pak Guati Dan Bu Laura (awas aja plagiat)</p>
+    </center>
+
+    <div class="konten-utama">
+        <!-- Pengaturan Target -->
+        <h3>Atur Target Celengan</h3>
+        <p>Masukkan angka target di bawah ini:</p>
+        <input type="number" id="input-target" placeholder="Contoh: 5000000">
+        <button id="btn-target" onclick="gantiTarget()">SET TARGET</button>
+
+        <br><br>
+        <hr>
+
+        <!-- Laporan Angka -->
+        <div class="box-angka">
+            <h2 class="teks-merah">Total Uang: <span id="teks-total">Rp 0</span></h2>
+            <h2 class="teks-biru">Target Harus Dicapai: <span id="teks-target">Rp 10.000.000</span></h2>
+        </div>
+
+        <hr>
+        <br>
+
+        <!-- Input Isi Tabungan -->
+        <h3>Isi Tabungan Kamu</h3>
+        <p>Ketik jumlah uang tanpa titik atau koma:</p>
+        <input type="number" id="input-uang" placeholder="Contoh: 10000">
+        <button id="btn-simpan" onclick="simpanUang()">MASUKKAN TABUNGAN</button>
+    </div>
+
+    <!-- Bagian Anggota Kelompok -->
+    <div class="footer-kelompok">
+        <h4>SUSUNAN ANGGOTA KELOMPOK:</h4>
+        <ul>
+            <li>1. Gero Ganteng</li>
+            <li>2. Bisma Ganteng</li>
+            <li>3. Edo Ganteng</li>
+            <li>4. Jonathan Ganteng</li>
+        </ul>
+    </div>
+
+    <!-- JavaScript fungsi tombol -->
+    <script>
+        let total = 0;
+        let target = 10000000;
+
+        function gantiTarget() {
+            let n = document.getElementById("input-target").value;
+            if(n == "" || n <= 0) {
+                alert("Isi angka target dulu!");
+                return;
+            }
+            target = parseInt(n);
+            document.getElementById("teks-target").innerText = "Rp " + target.toLocaleString("id-ID");
+            document.getElementById("input-target").value = "";
+        }
+
+        function simpanUang() {
+            let u = document.getElementById("input-uang").value;
+            if(u == "" || u <= 0) {
+                alert("Isi nominal uang dulu!");
+                return;
+            }
+            total += parseInt(u);
+            document.getElementById("teks-total").innerText = "Rp " + total.toLocaleString("id-ID");
+            document.getElementById("input-uang").value = "";
+
+            if(total >= target) {
+                alert("Yippiiii Tabungan Kamu Udah Penuh Nih :)))) kira kira mau dipake buat beli apah?");
+            }
+        }
+    </script>
+
+</body>
+</html>

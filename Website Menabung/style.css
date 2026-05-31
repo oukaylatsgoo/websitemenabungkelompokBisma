@@ -1,0 +1,84 @@
+/* Efek background abu-abu komputer jadul dan font standar koran */
+body {
+    background-color: #d4d0c8;
+    font-family: "Times New Roman", Times, serif;
+    margin: 10px;
+    color: #000000;
+}
+
+h1 {
+    color: #ff0000; /* Judul warna merah menyala */
+    text-decoration: underline; /* Garis bawah jadul */
+    margin-bottom: 0px;
+}
+
+/* Kotak tengah dengan border hitam tebal */
+.konten-utama {
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    padding: 15px;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* Kotak angka pake background kuning stabilo */
+.box-angka {
+    background-color: #ffff00;
+    border: 2px dashed #ff0000;
+    padding: 10px;
+}
+
+.teks-merah {
+    color: #cc0000;
+    margin: 5px 0;
+}
+
+.teks-biru {
+    color: #0000cc;
+    margin: 5px 0;
+}
+
+/* Input kotak kaku polosan */
+input {
+    width: 95%;
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #000000;
+}
+
+/* Tombol kotak abu-abu tebal mirip Windows 98 */
+button {
+    background-color: #cccccc;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #555555;
+    border-bottom: 2px solid #555555;
+    color: #000000;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    border-top: 2px solid #555555;
+    border-left: 2px solid #555555;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+/* Desain nama kelompok pakai list peluru biasa */
+.footer-kelompok {
+    background-color: #008080; /* Warna hijau toska jadul */
+    color: #ffffff;
+    border: 2px solid #000000;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.footer-kelompok ul {
+    margin-left: 20px;
+    padding: 0;
+}
